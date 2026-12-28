@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Bohdan Kolodii</h1>
-<h3 align="center">Strong Middle Angular Developer | Software Engineer</h3> 
+<h3 align="center">Senior Frontend / Full-Stack Engineer · Angular · React · TypeScript</h3> 
 
 - 🚀 **Currently:** Expanding my Full-Stack capabilities by learning **.NET**.
 - 💡 **Experience:** 5 years of professional experience specializing in **Angular** and 1 year working with **Node.js (Fastify)**.
@@ -12,6 +12,7 @@
 <h3 align="left">Connect with me:</h3>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://ua.linkedin.com/in/bohdan-kolodiy-2907011b4)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0E6B3C?style=for-the-badge&logo=githubpages&logoColor=white)](https://lobt2000.github.io/)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LOBTO)
 
 ---
