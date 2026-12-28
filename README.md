@@ -1,12 +1,10 @@
 <h1 align="center">Hi 👋, I'm Bohdan Kolodii</h1>
 <h3 align="center">Strong Middle Angular Developer | Software Engineer</h3> 
 
-[![Bohdan Kolodii profile views](https://u8views.com/api/v1/github/profiles/49165350/views/day-week-month-total-count.svg)](https://github.com/Yura935)
-
-- 🚀 **Currently:** Expanding my Full-Stack capabilities by learning **.NET**[cite: 12].
+- 🚀 **Currently:** Expanding my Full-Stack capabilities by learning **.NET**.
 - 💡 **Experience:** 5 years of professional experience specializing in **Angular** and 1 year working with **Node.js (Fastify)**.
 - 🏗️ **Core Projects:** Managed large-scale platforms like **Wizdi** (EdTech) and **Botsi** (SaaS Monetization).
-- 📫 **How to reach me:** [bkolodiy20013@gmail.com](mailto:bkolodiy20013@gmail.com) [cite: 7]
+- 📫 **How to reach me:** [bkolodiy20013@gmail.com](mailto:bkolodiy20013@gmail.com)
 - ⚡️ **Fun fact:** I write my own songs using AI!
 
 ---
@@ -50,6 +48,17 @@
 
 ---
 
+<h2 align="center">Pet Projects</h2>
+
+| Project | What it does | Stack |
+|:---|:---|:---|
+| [ДілиЧек](https://github.com/lobt2000/dilycheck) | Splits one receipt among friends from a fiscal QR code | React Native, Expo, TypeScript |
+| [Grocery Cards](https://github.com/lobt2000/grocery-cards) | Silpo and ATB loyalty cards, purchase history and sale matching | React Native, Expo, SQLite |
+| [LOE Outages](https://github.com/lobt2000/loe-outages) | Lvivoblenergo power outage schedule with home-screen widgets | Kotlin, Jetpack Compose |
+| [AniTube Personal](https://github.com/lobt2000/anitube-personal) | Tracks anime episodes, sends notifications and recommends titles | React Native, Expo, SQLite |
+
+---
+
 <h2 align="center">Activity</h2>
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Yura935&custom_title=Coding%20Activity&hide_border=true&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=lobt2000&custom_title=Coding%20Activity&hide_border=true&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
